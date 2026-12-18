@@ -95,9 +95,9 @@ Save real screenshots in `screenshots/` after running the checks. Do not mark a 
 
 Add your own screenshots after testing. Suggested filenames:
 
-- `screenshots/desktop-1440.png`
+- `screenshots/desktop-1920.png`
 - `screenshots/tablet-768.png`
-- `screenshots/mobile-375.png`
+- `screenshots/mobile-430.png`
 
 No screenshots are included yet; this avoids presenting unverified browser captures as evidence.
 

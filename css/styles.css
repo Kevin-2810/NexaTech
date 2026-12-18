@@ -1621,6 +1621,9 @@ p {
 }
 
 @media(max-width:1000px) {
+    .hero-section {
+        padding: 74px 50px 25px
+    }
     .hero-grid {
         gap: 30px
     }
@@ -1716,7 +1719,7 @@ p {
     }
 
     .hero-section {
-        padding: 74px 0 25px
+        padding: 74px 50px 25px
     }
 
     .hero-grid {
