@@ -1,6 +1,6 @@
 # NexaTech — Digital Solutions Landing Page
 
-A responsive, premium-style landing page for **NexaTech**, a fictional digital agency. Built as a mini-project using semantic HTML, Tailwind CSS utilities, custom CSS, and vanilla JavaScript.
+A responsive, premium-style landing page for <a href="https://kevin-2810.github.io/NexaTech/">**NexaTech**</a>, a fictional digital agency. Built as a mini-project using semantic HTML, Tailwind CSS utilities, custom CSS, and vanilla JavaScript.
 
 > **Demo honesty:** NexaTech, its partner names, project case studies, testimonials, prices, response-time statement, and statistics are illustrative assignment content. They do not represent a real company or verified results. The contact form validates locally and opens a prefilled email draft; it does not submit to a backend.
 
